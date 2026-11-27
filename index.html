@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rota 40 · pare de estudar sem ordem para a 1ª fase da OAB</title>
+<meta name="description" content="Caderno ilustrado para a 1ª fase do Exame de Ordem: 240 temas, 3 páginas para cada questão da prova, começando pelo que mais vale.">
+<meta property="og:title" content="Pare de estudar sem ordem para a 1ª fase da OAB.">
+<meta property="og:description" content="240 temas ilustrados na ordem dos pontos, com um teste em cada página.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#15213B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+/* ====== CONFIGURAÇÃO: troque só aqui ====== */
+window.R40_CFG = {
+  checkout: "https://pay.cakto.com.br/5bkmxyj_1381662",   // link do checkout (Cakto)
+  pixel: "",                                                            // ID do Pixel da Meta (só números); vazio = sem pixel
+  preco: "37",                                                          // preço que aparece na página
+  prova: "2027-01-10T13:00:00-03:00",                                   // data e hora da 1ª fase
+  exame: "48º Exame",
+  garantiaDias: 30
+};
+</script>
+<style>
+:root { --ink: #15213B; --paper: #FFFDF8; --y: #FFD84D; --co: #FF5A36; --bl: #2F6FED; --gr: #0E9F74; --pu: #7C5CFC; --mut: #5A657C; --line: #E3E6EE; --soft: #F4F1E8 }
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100% }
+body { font-family: Inter, system-ui, Arial, sans-serif; color: var(--ink); background: var(--paper); font-size: 17px; line-height: 1.55; padding-bottom: 76px; overflow-x: hidden }
+img { max-width: 100%; height: auto; display: block }
+h1, h2, h3, .dsp { font-family: "Bricolage Grotesque", Inter, Arial, sans-serif; letter-spacing: -.02em; line-height: 1.04 }
+mark { background: var(--y); color: var(--ink); padding: 0 .16em; border-radius: .12em }
+.w { width: min(1080px, 100% - 32px); margin-inline: auto }
+section { padding: 56px 0 }
+.eye { font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--co); margin-bottom: 12px }
+h2 { font-size: clamp(30px, 6.4vw, 46px); font-weight: 800; margin-bottom: 16px; text-wrap: balance }
+.lead { font-size: 18px; color: #2B3653; max-width: 720px }
+.btn { display: inline-block; background: var(--co); color: #fff; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 20px; padding: 18px 26px; border-radius: 16px; text-decoration: none; border: 2.5px solid var(--ink); box-shadow: 0 6px 0 var(--ink); transition: transform .12s, box-shadow .12s; width: 100%; max-width: 440px; text-align: center; line-height: 1.15 }
+.btn:hover { transform: translateY(2px); box-shadow: 0 4px 0 var(--ink) } .btn:active { transform: translateY(6px); box-shadow: 0 0 0 var(--ink) }
+.micro { font-size: 13.5px; color: var(--mut); font-weight: 600; margin-top: 14px }
+
+/* barra do prazo */
+.prazo { background: var(--ink); color: #fff; text-align: center; font-size: 14px; font-weight: 600; padding: 9px 12px; position: sticky; top: 0; z-index: 40 }
+.prazo b { color: var(--y); font-weight: 800 }
+
+/* topo */
+.hero { padding: 34px 0 44px; background: radial-gradient(1200px 500px at 80% -10%, #FFE9A8 0, transparent 60%), var(--paper) }
+.hero .w { display: grid; gap: 30px; align-items: center }
+.logo { display: inline-flex; background: var(--ink); color: #fff; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 17px; padding: 6px 12px; border-radius: 9px; letter-spacing: .03em; margin-bottom: 20px }
+.logo b { color: var(--y) }
+.hero h1 { font-size: clamp(40px, 10.6vw, 72px); font-weight: 800; margin-bottom: 18px; text-wrap: balance }
+.hero h1 mark { padding: 0 .12em }
+.hero p.sub { font-size: 19px; color: #2B3653; margin-bottom: 24px; max-width: 560px }
+.leque { position: relative; height: clamp(330px, 92vw, 520px); margin: 0 auto; width: min(100%, 520px) }
+.leque img { position: absolute; width: 56%; border-radius: 8px; border: 2.5px solid var(--ink); box-shadow: 0 14px 30px #15213b33; background: #fff }
+.leque img:nth-child(1) { left: 0; top: 9%; transform: rotate(-9deg) }
+.leque img:nth-child(2) { right: 0; top: 6%; transform: rotate(8deg) }
+.leque img:nth-child(3) { left: 22%; top: 0; transform: rotate(-1deg); box-shadow: 0 22px 44px #15213b55 }
+.leque .selo { position: absolute; right: 2%; bottom: 3%; background: var(--y); border: 2.5px solid var(--ink); border-radius: 50%; width: 112px; height: 112px; display: grid; place-items: center; text-align: center; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 13px; line-height: 1.05; transform: rotate(9deg); box-shadow: 0 5px 0 var(--ink) }
+.leque .selo b { display: block; font-size: 34px }
+.nums { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 28px }
+.nums div { background: #fff; border: 2px solid var(--ink); border-radius: 14px; padding: 12px 14px }
+.nums b { font-family: "Bricolage Grotesque"; font-size: 30px; line-height: 1; display: block } .nums span { font-size: 13px; font-weight: 600; color: var(--mut); line-height: 1.25; display: block; margin-top: 3px }
+
+/* a conta */
+.conta { background: var(--ink); color: #fff }
+.conta .eye { color: var(--y) } .conta .lead { color: #D5DBEA }
+.barras { margin: 26px 0 8px; display: grid; gap: 7px }
+.barras .l { display: grid; grid-template-columns: 148px 1fr 26px; gap: 10px; align-items: center; font-size: 13.5px; font-weight: 600 }
+.barras .l span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #D5DBEA }
+.barras .l i { height: 16px; border-radius: 8px; display: block; transform-origin: left; transform: scaleX(0); transition: transform .9s cubic-bezier(.2, .8, .2, 1) }
+.barras.on .l i { transform: scaleX(1) }
+.barras .l b { font-family: "Bricolage Grotesque"; font-size: 16px; text-align: right }
+.barras .corte { border-top: 2px dashed #ffffff55; margin: 6px 0; position: relative; height: 0 }
+.barras .corte em { position: absolute; right: 0; top: -11px; background: var(--y); color: var(--ink); font-style: normal; font-weight: 800; font-size: 11.5px; padding: 2px 8px; border-radius: 99px }
+.calc { background: #fff; color: var(--ink); border-radius: 20px; padding: 22px 18px; margin-top: 30px; border: 2.5px solid var(--y) }
+.calc h3 { font-size: 24px; margin-bottom: 4px } .calc p { font-size: 14.5px; color: var(--mut); margin-bottom: 16px }
+.calc label { display: flex; justify-content: space-between; font-weight: 700; font-size: 14.5px; margin-top: 12px } .calc label b { font-family: "Bricolage Grotesque"; font-size: 18px }
+input[type=range] { width: 100%; accent-color: var(--co); height: 34px }
+.placar { margin-top: 16px; background: var(--soft); border-radius: 14px; padding: 16px; text-align: center }
+.placar .n { font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 64px; line-height: 1 } .placar .n small { font-size: 22px; color: var(--mut) }
+.regua { height: 18px; border-radius: 9px; background: #DDD6C4; position: relative; margin: 12px 0 8px; overflow: visible }
+.regua i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 9px; background: var(--gr); transition: width .25s, background .25s }
+.regua u { position: absolute; left: 50%; top: -6px; bottom: -6px; width: 3px; background: var(--ink) }
+.regua u::after { content: "40"; position: absolute; top: -20px; left: -9px; font-weight: 800; font-size: 13px; font-family: "Bricolage Grotesque" }
+.placar p { margin: 0; font-weight: 700; color: var(--ink); font-size: 15.5px }
+.nota { font-size: 12.5px; color: #AEB7CC; margin-top: 16px; line-height: 1.45 }
+
+/* cartões */
+.grade { display: grid; gap: 14px; margin-top: 26px }
+.card { background: #fff; border: 2px solid var(--ink); border-radius: 18px; padding: 20px }
+.card h3 { font-size: 22px; margin-bottom: 8px } .card p { font-size: 15.5px; color: #2B3653 }
+.card .n { font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 15px; background: var(--y); border: 2px solid var(--ink); border-radius: 50%; width: 34px; height: 34px; display: grid; place-items: center; margin-bottom: 12px }
+.fundo { background: var(--soft) }
+
+/* a página */
+.anat { display: grid; gap: 26px; margin-top: 26px; align-items: start }
+.anat img { border: 2.5px solid var(--ink); border-radius: 12px; box-shadow: 0 16px 36px #15213b2e; width: 100% }
+.passos { display: grid; gap: 12px; counter-reset: p }
+.passos li { list-style: none; background: #fff; border: 2px solid var(--ink); border-radius: 16px; padding: 14px 16px 14px 60px; position: relative; counter-increment: p; font-size: 15.5px }
+.passos li::before { content: counter(p); position: absolute; left: 14px; top: 14px; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: #fff; font-family: "Bricolage Grotesque"; font-weight: 800; display: grid; place-items: center }
+.passos li b { display: block; font-family: "Bricolage Grotesque"; font-size: 19px }
+
+/* lei x rota */
+.abas { display: flex; gap: 8px; margin: 24px 0 14px }
+.abas button { flex: 1; font: inherit; font-weight: 800; font-size: 15px; padding: 12px; border-radius: 12px; border: 2px solid var(--ink); background: #fff; cursor: pointer; color: var(--ink) }
+.abas button.on { background: var(--ink); color: #fff }
+.lei { background: #fff; border: 2px solid var(--ink); border-radius: 14px; padding: 22px 20px; font-family: Georgia, "Times New Roman", serif; font-size: 15px; line-height: 1.6; color: #222 }
+.lei h4 { text-align: center; font-size: 13px; letter-spacing: .08em; margin-bottom: 12px; font-family: Georgia, serif }
+.lei p { margin-bottom: 10px; text-align: justify }
+.duo { display: grid; gap: 14px } .duo > * { display: none } .duo > .on { display: block }
+.duo img { border: 2.5px solid var(--ink); border-radius: 12px; width: 100%; max-width: 520px; margin-inline: auto }
+
+/* teste */
+.quiz { background: #fff; border: 2.5px solid var(--ink); border-radius: 20px; padding: 22px 18px; margin-top: 24px; box-shadow: 0 8px 0 var(--ink) }
+.quiz .tema { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--bl); margin-bottom: 8px }
+.quiz .q { font-weight: 700; font-size: 17px; margin-bottom: 14px }
+.quiz button.alt { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; font: inherit; font-size: 15.5px; background: var(--paper); border: 2px solid #C9CFDB; border-radius: 12px; padding: 12px 14px; margin-bottom: 9px; cursor: pointer; color: var(--ink) }
+.quiz button.alt i { font-style: normal; font-weight: 800; width: 28px; height: 28px; flex: none; border-radius: 50%; border: 2px solid var(--ink); display: grid; place-items: center; font-size: 13px; background: #fff }
+.quiz button.alt.ok { background: #DDF5EC; border-color: var(--gr) } .quiz button.alt.no { background: #FFE9E2; border-color: var(--co) }
+.quiz .fb { display: none; background: var(--soft); border-radius: 12px; padding: 14px; font-size: 15px; margin-top: 6px } .quiz .fb.on { display: block } .quiz .fb b { font-family: "Bricolage Grotesque"; font-size: 18px; display: block; margin-bottom: 2px }
+.quiz .prox { margin-top: 12px; font: inherit; font-weight: 800; background: var(--ink); color: #fff; border: 0; border-radius: 10px; padding: 11px 16px; cursor: pointer; display: none } .quiz .prox.on { display: inline-block }
+
+/* galeria */
+.trilho { display: flex; gap: 14px; overflow-x: auto; padding: 8px 16px 22px; scroll-snap-type: x mandatory; margin-top: 22px; -webkit-overflow-scrolling: touch }
+.trilho figure { flex: none; width: min(74vw, 300px); scroll-snap-align: center; cursor: zoom-in }
+.trilho img { border: 2px solid var(--ink); border-radius: 10px; box-shadow: 0 8px 20px #15213b26; aspect-ratio: 210 / 297; background: #fff }
+.trilho figcaption { font-size: 13px; font-weight: 700; margin-top: 8px; text-align: center; color: var(--mut) }
+.zoom { position: fixed; inset: 0; background: #0b1020ee; z-index: 100; display: none; overflow: auto; padding: 14px; cursor: zoom-out } .zoom.on { display: block } .zoom img { width: min(100%, 900px); margin: 0 auto; border-radius: 8px }
+
+/* mapa */
+.trecho { margin-top: 22px } .trecho h3 { font-size: 15px; font-family: Inter; letter-spacing: .08em; text-transform: uppercase; font-weight: 800; margin-bottom: 10px; display: flex; align-items: center; gap: 8px }
+.trecho h3 i { width: 12px; height: 12px; border-radius: 50% }
+details.bl { background: #fff; border: 2px solid var(--ink); border-radius: 14px; margin-bottom: 8px; overflow: hidden }
+details.bl summary { list-style: none; cursor: pointer; padding: 13px 14px; display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px }
+details.bl summary::-webkit-details-marker { display: none }
+details.bl summary .nn { font-family: "Bricolage Grotesque"; font-weight: 800; color: #fff; border-radius: 8px; padding: 2px 8px; font-size: 14px }
+details.bl summary em { margin-left: auto; font-style: normal; font-size: 12.5px; font-weight: 700; color: var(--mut); white-space: nowrap }
+details.bl summary::after { content: "+"; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 22px; line-height: 1; margin-left: 4px }
+details.bl[open] summary::after { content: "–" }
+details.bl ol { padding: 0 14px 14px 38px; font-size: 14.5px; color: #2B3653; columns: 1 } details.bl li { padding: 2px 0 }
+
+/* bônus e oferta */
+.bonus { display: grid; gap: 14px; margin-top: 26px }
+.bonus .card { position: relative; padding-top: 30px } .bonus .tagb { position: absolute; top: -13px; left: 16px; background: var(--y); border: 2px solid var(--ink); border-radius: 99px; font-weight: 800; font-size: 12px; padding: 3px 12px; letter-spacing: .06em }
+.bonus .como { font-size: 13.5px; color: var(--mut); margin-top: 8px; font-weight: 600 }
+table.cmp { width: 100%; border-collapse: collapse; margin-top: 24px; font-size: 14.5px; background: #fff; border: 2px solid var(--ink); border-radius: 14px; overflow: hidden }
+table.cmp th, table.cmp td { padding: 11px 8px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle } table.cmp td:first-child, table.cmp th:first-child { text-align: left; font-weight: 600; padding-left: 14px }
+table.cmp th { font-family: "Bricolage Grotesque"; font-size: 14px; background: var(--soft) } table.cmp th.nos { background: var(--ink); color: var(--y) } table.cmp td.nos { background: #FFF6CC; font-weight: 800 }
+.oferta { background: var(--ink); color: #fff }
+.caixa { background: #fff; color: var(--ink); border-radius: 24px; padding: 26px 20px; border: 3px solid var(--y); max-width: 560px; margin: 26px auto 0; text-align: center }
+.caixa ul { list-style: none; text-align: left; margin: 18px 0; display: grid; gap: 9px; font-size: 15.5px; font-weight: 600 }
+.caixa li { padding-left: 30px; position: relative } .caixa li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--gr); color: #fff; font-weight: 800; font-size: 13px; display: grid; place-items: center }
+.caixa li small { display: block; font-weight: 500; color: var(--mut); font-size: 13.5px }
+.preco { font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 84px; line-height: 1; margin: 6px 0 2px } .preco small { font-size: 30px; vertical-align: top; position: relative; top: 12px; margin-right: 4px }
+.caixa .unico { font-weight: 700; color: var(--mut); margin-bottom: 16px; font-size: 15px }
+.caixa .ancora { background: var(--soft); border-radius: 12px; padding: 12px; font-size: 14.5px; margin-top: 18px; text-align: left }
+.gar { display: grid; gap: 18px; align-items: center; background: #fff; border: 2.5px solid var(--ink); border-radius: 22px; padding: 24px 20px; margin-top: 8px }
+.gar .sel { width: 120px; height: 120px; border-radius: 50%; background: var(--y); border: 3px solid var(--ink); display: grid; place-items: center; text-align: center; font-family: "Bricolage Grotesque"; font-weight: 800; line-height: 1; font-size: 14px; box-shadow: 0 6px 0 var(--ink); margin: 0 auto } .gar .sel b { font-size: 48px; display: block }
+.pq { display: grid; gap: 14px; margin-top: 24px } .pq ul { list-style: none; display: grid; gap: 8px; font-size: 15.5px } .pq li { padding-left: 28px; position: relative }
+.pq .sim li::before { content: "✓"; position: absolute; left: 0; color: var(--gr); font-weight: 800 } .pq .nao li::before { content: "✕"; position: absolute; left: 0; color: var(--co); font-weight: 800 }
+details.faq { border-bottom: 2px solid var(--ink); padding: 16px 0 } details.faq summary { cursor: pointer; font-weight: 800; font-size: 17.5px; list-style: none; display: flex; justify-content: space-between; gap: 12px; font-family: "Bricolage Grotesque" }
+details.faq summary::-webkit-details-marker { display: none } details.faq summary::after { content: "+"; font-size: 24px; line-height: 1 } details.faq[open] summary::after { content: "–" } details.faq p { margin-top: 10px; font-size: 15.5px; color: #2B3653 }
+.fim { text-align: center; background: var(--y) } .fim h2 { max-width: 760px; margin-inline: auto } .fim .btn { margin-top: 10px }
+footer { background: var(--ink); color: #AEB7CC; font-size: 12.5px; padding: 26px 0 30px; text-align: center; line-height: 1.6 }
+.fixo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: #fff; border-top: 2.5px solid var(--ink); padding: 10px 14px; display: flex; align-items: center; gap: 12px; transform: translateY(110%); transition: transform .25s }
+.fixo.on { transform: none } .fixo div { font-size: 12.5px; font-weight: 700; color: var(--mut); line-height: 1.2 } .fixo div b { font-family: "Bricolage Grotesque"; font-size: 24px; color: var(--ink); display: block }
+.fixo .btn { font-size: 16px; padding: 13px 10px; box-shadow: 0 4px 0 var(--ink); border-radius: 12px; flex: 1 }
+.cta { margin-top: 30px; text-align: center } .cta .btn { margin-inline: auto }
+
+@media (min-width: 860px) {
+  body { font-size: 18px; padding-bottom: 0 }
+  section { padding: 84px 0 }
+  .hero .w { grid-template-columns: 1.05fr .95fr; gap: 40px } .hero { padding: 56px 0 70px } .hero h1 { font-size: 58px }
+  .nums { grid-template-columns: repeat(4, 1fr) }
+  .grade, .bonus { grid-template-columns: repeat(3, 1fr) } .grade.g4 { grid-template-columns: repeat(2, 1fr) } .bonus { grid-template-columns: repeat(2, 1fr) }
+  .anat { grid-template-columns: .9fr 1.1fr; gap: 44px }
+  .duo { grid-template-columns: 1fr 1fr; align-items: start } .duo > * { display: block } .abas { display: none }
+  .barras .l { grid-template-columns: 260px 1fr 30px; font-size: 15px }
+  .calcw { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center }
+  .gar { grid-template-columns: 150px 1fr; padding: 34px } .pq { grid-template-columns: 1fr 1fr }
+  details.bl ol { columns: 2 } .fixo { display: none }
+  .trilho figure { width: 280px }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important } }
+</style>
+</head>
+<body>
+
+<div class="prazo" id="prazo">1ª fase do 48º Exame: 10/01/2027</div>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="logo">ROTA<b>40</b></span>
+    <p class="eye">Caderno ilustrado para a 1ª fase da OAB</p>
+    <h1>Pare de estudar <mark>sem ordem</mark> pra 1ª fase da OAB.</h1>
+    <p class="sub">Você lê um pouco de cada matéria, esquece o que leu e chega perto da prova sem saber se vai passar. O Rota 40 é o caderno que põe a 1ª fase <b>em ordem</b>: 240 temas desenhados, do que mais cai para o que menos cai, com um teste em cada página.</p>
+    <a class="btn ck" href="#oferta">Quero o Rota 40 por R$ <span class="pr">37</span> →</a>
+    <p class="micro">Pagamento único · Acesso na hora por e-mail · <span class="gd">30</span> dias de garantia</p>
+  </div>
+  <div class="leque" aria-label="Páginas do caderno Rota 40">
+    <img src="img/h1.webp" alt="Página ilustrada do Rota 40" width="760" height="1075">
+    <img src="img/h2.webp" alt="Página ilustrada do Rota 40" width="760" height="1075">
+    <img src="img/h3.webp" alt="Página ilustrada do Rota 40" width="760" height="1075">
+    <div class="selo"><span><b>240</b>temas<br>desenhados</span></div>
+  </div>
+</div>
+<div class="w"><div class="nums">
+  <div><b>240</b><span>temas, um por página, do que mais cai para o que menos cai</span></div>
+  <div><b>240</b><span>testes no estilo da FGV, com gabarito comentado</span></div>
+  <div><b>17</b><span>blocos: todas as matérias da 1ª fase</span></div>
+  <div><b>4</b><span>bônus para a reta final, no mesmo pagamento</span></div>
+</div></div>
+</header>
+
+<section><div class="w">
+  <p class="eye">Se você se reconhece aqui</p>
+  <h2>O problema não é falta de estudo. É estudar do jeito errado.</h2>
+  <div class="grade g4">
+    <div class="card"><div class="n">1</div><h3>Você estuda sem ordem</h3><p>Segunda é Civil, terça pula para Penal, e Ética, que é a que mais cai, fica para a véspera. No domingo, a sensação é de não ter saído do lugar.</p></div>
+    <div class="card"><div class="n">2</div><h3>Lê hoje, esquece amanhã</h3><p>Texto corrido de lei e de doutrina dá sensação de domínio. Sem se testar, some tudo antes da prova.</p></div>
+    <div class="card"><div class="n">3</div><h3>Não sabe se vai passar</h3><p>Você estuda todo dia e a insegurança só aumenta, porque nada mostra quantos pontos você já tem.</p></div>
+    <div class="card"><div class="n">4</div><h3>O tempo está acabando</h3><p>Trabalho, faculdade, casa. Sobra uma hora à noite, e ela vai embora decidindo por onde começar.</p></div>
+  </div>
+  <p class="lead" style="margin-top:26px">O Rota 40 resolve os quatro com a mesma ideia: <b>a prova inteira em ordem</b>, um tema por página, com teste, placar e plano prontos.</p>
+</div></section>
+
+<section class="conta"><div class="w">
+  <p class="eye">Por que a ordem importa</p>
+  <h2>A prova não cobra as 17 matérias por igual. Por que estudar todas por igual?</h2>
+  <p class="lead">São 80 questões e passa quem acerta 40. Veja de onde elas costumam vir:</p>
+  <div class="barras" id="barras"></div>
+  <div class="calcw">
+    <div>
+      <h2 style="margin-top:30px;font-size:clamp(26px,5.4vw,38px)">Dez matérias somam <mark>58</mark> das 80 questões.</h2>
+      <p class="lead">Acertando 7 de cada 10 nessas dez, você chega a 40 antes de abrir as outras. É por isso que o Rota 40 começa por Ética (8 questões) e dá a cada matéria o espaço que ela tem na prova.</p>
+    </div>
+    <div class="calc">
+      <h3 class="dsp">Faça a sua conta</h3>
+      <p>Arraste e veja quantos acertos dá.</p>
+      <label>Acerto nas 10 matérias maiores (58 questões) <b id="va">70%</b></label>
+      <input type="range" id="ra" min="30" max="100" value="70" aria-label="Percentual de acerto nas dez matérias maiores">
+      <label>Acerto nas outras (22 questões) <b id="vb">25%</b></label>
+      <input type="range" id="rb" min="0" max="100" value="25" aria-label="Percentual de acerto nas demais matérias">
+      <div class="placar"><div class="n dsp"><span id="tot">46</span><small> / 80</small></div>
+        <div class="regua"><i id="fill"></i><u></u></div><p id="veredito"></p></div>
+    </div>
+  </div>
+  <p class="nota">A distribuição por matéria não é fixada no edital: é o padrão observado nas provas recentes da FGV e pode variar de um exame para outro. A calculadora é uma simulação, não uma previsão do seu resultado.</p>
+</div></section>
+
+<section class="fundo"><div class="w">
+  <p class="eye">O que tem em cada página</p>
+  <h2>Uma página por tema. Cinco passos, sempre os mesmos.</h2>
+  <div class="anat">
+    <img src="img/anatomia.webp" alt="Página do Rota 40 com explicação, tabela, quadrinhos, pegadinha e teste" width="760" height="1075" loading="lazy">
+    <ol class="passos">
+      <li><b>Direto ao ponto</b>O conceito em duas ou três linhas, com o artigo da lei ao lado. Sem parágrafo de doutrina.</li>
+      <li><b>Lado a lado</b>Os institutos que a banca mistura, na mesma tabela, com a diferença marcada.</li>
+      <li><b>Na prática</b>Três quadrinhos com o caso, do jeito que ele aparece no enunciado da questão.</li>
+      <li><b>Pegadinha da banca</b>A troca de palavra, prazo ou sujeito que costuma derrubar a alternativa.</li>
+      <li><b>Teste-relâmpago</b>Uma questão no estilo da FGV em toda página. Você responde antes de virar para o gabarito comentado.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <p class="eye">O mesmo assunto, dois jeitos</p>
+  <h2>Na lei você lê três vezes. Aqui você vê de primeira.</h2>
+  <div class="abas"><button class="on" data-t="0">Na lei seca</button><button data-t="1">No Rota 40</button></div>
+  <div class="duo" id="duo">
+    <div class="lei on"><h4>CÓDIGO PENAL</h4>
+      <p><b>Art. 155.</b> Subtrair, para si ou para outrem, coisa alheia móvel: Pena: reclusão, de um a quatro anos, e multa.</p>
+      <p><b>Art. 157.</b> Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência: Pena: reclusão, de quatro a dez anos, e multa.</p>
+      <p><b>Art. 158.</b> Constranger alguém, mediante violência ou grave ameaça, e com o intuito de obter para si ou para outrem indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa: Pena: reclusão, de quatro a dez anos, e multa.</p>
+    </div>
+    <div><img src="img/lei-rota.webp" alt="Furto, roubo e extorsão desenhados no Rota 40" width="760" height="1075" loading="lazy"></div>
+  </div>
+  <p class="micro" style="text-align:center">O conteúdo é o mesmo. A lei continua sendo a fonte, e cada página do caderno diz de qual artigo saiu.</p>
+</div></section>
+
+<section class="fundo"><div class="w">
+  <p class="eye">Prove antes de comprar</p>
+  <h2>Responda um teste do caderno agora.</h2>
+  <p class="lead">Toda página termina assim. É o que separa "eu li" de "eu sei".</p>
+  <div class="quiz" id="quiz"></div>
+  <div class="cta"><a class="btn ck" href="#oferta">Quero os 240 temas com teste →</a></div>
+</div></section>
+
+<section><div class="w">
+  <p class="eye">Por dentro do caderno</p>
+  <h2>Folheie antes de decidir.</h2>
+  <p class="lead">Páginas reais, uma de cada matéria. Toque para ampliar.</p>
+</div>
+  <div class="trilho" id="trilho"></div>
+</section>
+
+<section class="fundo"><div class="w">
+  <p class="eye">O mapa da rota</p>
+  <h2>17 blocos, na ordem do que mais vale.</h2>
+  <p class="lead">Abra um bloco para ver os temas. Cada matéria tem 3 páginas para cada questão que costuma ter na prova.</p>
+  <div id="mapa"></div>
+</div></section>
+
+<section><div class="w">
+  <p class="eye">Inclusos no mesmo pagamento</p>
+  <h2>Quatro bônus para a reta final.</h2>
+  <div class="bonus">
+    <div class="card"><span class="tagb">BÔNUS 1</span><h3>Plano por Pontos</h3><p>Quatro cronogramas prontos (45, 30, 15 e 7 dias) que distribuem os blocos pelo peso na prova e já reservam os dias de revisão.</p><p class="como">Você abre, vê o bloco do dia e começa.</p></div>
+    <div class="card"><span class="tagb">BÔNUS 2</span><h3>Caderno de Testes</h3><p>Os 240 testes-relâmpago reunidos por matéria, para refazer na semana da prova, com gabarito comentado no fim.</p><p class="como">É a sua revisão ativa, sem reler o caderno inteiro.</p></div>
+    <div class="card"><span class="tagb">BÔNUS 3</span><h3>Placar dos 40</h3><p>Uma folha para marcar acertos e erros por matéria e enxergar, de relance, quantos pontos você já tem e onde estão os que faltam.</p><p class="como">Preencha depois de cada bloco.</p></div>
+    <div class="card"><span class="tagb">BÔNUS 4</span><h3>Manual do Dia da Prova</h3><p>Ordem de resolução, divisão das 5 horas, o que fazer com a questão que travou e o checklist do que levar.</p><p class="como">Leia na véspera. Dez minutos.</p></div>
+  </div>
+</div></section>
+
+<section class="fundo"><div class="w">
+  <p class="eye">Comparando</p>
+  <h2>O que muda em relação a um resumo comum.</h2>
+  <table class="cmp">
+    <thead><tr><th></th><th class="nos">Rota 40</th><th>Resumo ilustrado comum</th><th>Ler a doutrina</th></tr></thead>
+    <tbody>
+      <tr><td>Páginas na proporção das questões da prova</td><td class="nos">Sim</td><td>Não</td><td>Não</td></tr>
+      <tr><td>Temas na ordem do que mais cai</td><td class="nos">Sim</td><td>Às vezes</td><td>Não</td></tr>
+      <tr><td>Teste com gabarito comentado em toda página</td><td class="nos">Sim</td><td>Raro</td><td>Não</td></tr>
+      <tr><td>Texto pesquisável (busca por palavra no PDF)</td><td class="nos">Sim</td><td>Quase nunca</td><td>Depende</td></tr>
+      <tr><td>Fonte legal indicada em cada tema</td><td class="nos">Sim</td><td>Às vezes</td><td>Sim</td></tr>
+      <tr><td>Tempo para passar por uma matéria</td><td class="nos">Horas</td><td>Horas</td><td>Semanas</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="oferta" id="oferta"><div class="w" style="text-align:center">
+  <p class="eye" style="color:var(--y)">Tudo o que você recebe hoje</p>
+  <h2>O caderno inteiro e os 4 bônus.</h2>
+  <div class="caixa">
+    <span class="logo" style="margin-bottom:6px">ROTA<b>40</b></span>
+    <ul>
+      <li>Caderno Rota 40: 240 temas ilustrados<small>17 blocos, na ordem dos pontos, em PDF pesquisável</small></li>
+      <li>240 testes-relâmpago com gabarito comentado<small>um em cada página</small></li>
+      <li>Bônus 1: Plano por Pontos (45, 30, 15 e 7 dias)</li>
+      <li>Bônus 2: Caderno de Testes para refazer</li>
+      <li>Bônus 3: Placar dos 40</li>
+      <li>Bônus 4: Manual do Dia da Prova</li>
+      <li>Correções e atualizações desta edição até a prova<small>se algo mudar ou for corrigido, você recebe a versão nova</small></li>
+    </ul>
+    <div class="preco dsp"><small>R$</small><span class="pr">37</span></div>
+    <p class="unico">pagamento único · Pix ou cartão · sem mensalidade</p>
+    <a class="btn ck" href="#">Quero começar pelo que vale mais →</a>
+    <p class="micro">Acesso enviado para o seu e-mail assim que o pagamento é confirmado.</p>
+    <div class="ancora"><b>Para comparar:</b> a taxa de inscrição do Exame é de R$ 350. Quem reprova paga a taxa de novo e espera cerca de quatro meses pela próxima prova.</div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <div class="gar">
+    <div class="sel"><span><b class="gd">30</b>dias de<br>garantia</span></div>
+    <div><h2 style="font-size:clamp(26px,5.4vw,36px)">Leia, use e decida depois.</h2>
+    <p class="lead">Você tem <span class="gd">30</span> dias para folhear os 17 blocos e estudar com o caderno. Se não servir para você, é só pedir pelo e-mail de acesso e o valor volta inteiro. Não precisa justificar.</p></div>
+  </div>
+  <div class="pq">
+    <div class="card sim"><h3>É para você que</h3><ul>
+      <li>vai fazer a 1ª fase e tem pouco tempo até a prova;</li><li>trabalha, estuda e precisa revisar no celular;</li><li>já bateu na trave e quer saber onde estão os pontos;</li><li>confunde institutos parecidos e cai em pegadinha;</li><li>aprende melhor vendo esquema do que lendo parágrafo.</li></ul></div>
+    <div class="card nao"><h3>Não é para você que</h3><ul>
+      <li>procura um curso em vídeo com professor;</li><li>quer material de 2ª fase (este é da prova objetiva);</li><li>espera aprovação garantida: nenhum material sério promete isso;</li><li>pretende estudar só por resumo, sem fazer questões e sem abrir a lei.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="fundo"><div class="w" style="max-width:800px">
+  <p class="eye">Perguntas frequentes</p>
+  <h2>Antes de você decidir.</h2>
+  <details class="faq"><summary>Como eu recebo?</summary><p>Por e-mail, logo depois da confirmação do pagamento (no Pix é na hora). Você recebe o link para baixar o caderno e os bônus em PDF.</p></details>
+  <details class="faq"><summary>Funciona no celular? Posso imprimir?</summary><p>Sim para os dois. As páginas foram desenhadas em A4, ficam nítidas na impressão e legíveis na tela do celular com zoom. Como o texto é texto de verdade, e não imagem, dá para pesquisar qualquer palavra no PDF.</p></details>
+  <details class="faq"><summary>Serve para qual Exame?</summary><p>Para a 1ª fase do Exame de Ordem Unificado. Esta edição foi fechada para o <span class="ex">48º Exame</span> (prova em 10/01/2027). O conteúdo segue o programa da prova objetiva, que muda pouco de um exame para outro.</p></details>
+  <details class="faq"><summary>O conteúdo é confiável e está atualizado?</summary><p>Cada tema indica o artigo, a lei ou a súmula de onde saiu, para você conferir na fonte. Se você encontrar algo a corrigir, responda o e-mail de acesso: a correção entra na edição e todos os compradores recebem a versão nova.</p></details>
+  <details class="faq"><summary>Serve para quem está começando do zero?</summary><p>Serve como mapa e como primeira leitura, porque explica cada tema de forma direta. Mas ele rende mais para quem já viu a matéria na faculdade e precisa organizar, revisar e treinar.</p></details>
+  <details class="faq"><summary>Em quanto tempo eu passo pelo caderno?</summary><p>Uma página leva de 3 a 5 minutos com o teste. O Plano por Pontos (bônus) traz roteiros de 45, 30, 15 e 7 dias; no mais curto você cobre as dez matérias maiores.</p></details>
+  <details class="faq"><summary>Substitui cursinho, questões e lei seca?</summary><p>Não. É material de apoio: organiza o que estudar primeiro, encurta a revisão e treina você nos pontos em que a banca troca palavra. Fazer provas anteriores e ler a lei continua sendo necessário.</p></details>
+  <details class="faq"><summary>O pagamento é único?</summary><p>Sim. Você paga uma vez e o material é seu. Não há mensalidade nem renovação.</p></details>
+  <details class="faq"><summary>E se eu não gostar?</summary><p>Você tem <span class="gd">30</span> dias de garantia. Peça o reembolso pelo e-mail de acesso e o valor é devolvido integralmente.</p></details>
+</div></section>
+
+<section class="fim"><div class="w">
+  <h2 id="fimh">A prova tem data. Seu estudo precisa de ordem.</h2>
+  <p class="lead" style="margin:0 auto 18px">Comece hoje pela matéria que mais vale.</p>
+  <a class="btn ck" href="#oferta" style="margin-inline:auto">Quero o Rota 40 por R$ <span class="pr">37</span> →</a>
+  <p class="micro" style="color:#3B3518">Pagamento único · Acesso por e-mail · <span class="gd">30</span> dias de garantia</p>
+</div></section>
+
+<footer><div class="w">
+  <p>Rota 40 é um material de estudo independente, sem vínculo com a Ordem dos Advogados do Brasil, com a FGV ou com órgãos públicos.</p>
+  <p>Material de apoio ao estudo e à revisão. Não garante aprovação e não substitui o edital, a legislação atualizada e a resolução de questões.</p>
+  <p style="margin-top:8px">© 2026 Rota 40. Todos os direitos reservados nos termos da Lei nº 9.610/98.</p>
+</div></footer>
+
+<div class="fixo" id="fixo"><div><b>R$ <span class="pr">37</span></b>pagamento único</div><a class="btn ck" href="#oferta">Quero o Rota 40 →</a></div>
+<div class="zoom" id="zoom"><img alt="Página ampliada"></div>
+
+<script>
+const D = {"dist": [["Ética e Estatuto da OAB", 8, 1], ["Direito Constitucional", 6, 2], ["Direito Civil", 6, 2], ["Direito Processual Civil", 6, 2], ["Direito Penal", 6, 2], ["Direito Processual Penal", 6, 2], ["Direito Administrativo", 5, 3], ["Direito do Trabalho", 5, 3], ["Processo do Trabalho", 5, 3], ["Direito Tributário", 5, 3], ["Direito Empresarial", 4, 4], ["Direitos Humanos", 2, 4], ["Direito Internacional", 2, 4], ["Direito do Consumidor", 2, 4], ["ECA", 2, 4], ["Direito Ambiental", 2, 4], ["Direito Financeiro", 2, 4], ["Direito Previdenciário", 2, 4], ["Direito Eleitoral", 2, 4], ["Filosofia do Direito", 2, 4]], "znome": {"1": "Trecho 1 · a matéria que mais vale", "2": "Trecho 2 · as cinco matérias de 6 questões", "3": "Trecho 3 · as matérias de 5 questões", "4": "Trecho 4 · os pontos que fecham a conta"}, "galeria": [["pag-01.webp", "Ética e Estatuto da OAB · Incompatibilidade x Impedimento"], ["pag-02.webp", "Direito Constitucional · Controle difuso x Controle concentrado"], ["pag-03.webp", "Direito Civil · Prescrição x Decadência"], ["pag-04.webp", "Direito Processual Civil · Agravo de instrumento e o rol do art. 1.015"], ["pag-05.webp", "Direito Penal · Desistência x Arrep. eficaz x Arrep. posterior"], ["pag-06.webp", "Direito Processual Penal · Ação penal: incondicionada x condicionada x privada"], ["pag-07.webp", "Direito Administrativo · Improbidade: dolo, espécies e sanções"], ["pag-08.webp", "Direito do Trabalho · Dispensa sem justa causa x Demissão x Acordo"], ["pag-09.webp", "Direito Processual do Trabalho · Recurso ordinário x Revista x Agravo de petição"], ["pag-10.webp", "Direito Tributário e Financeiro · Anterioridade anual x nonagesimal"], ["pag-11.webp", "Direito Empresarial · Endosso x Aval x Aceite"], ["pag-12.webp", "Direitos Humanos e Internacional · Comissão x Corte Interamericana"], ["pag-13.webp", "Direito do Consumidor · Fato x Vício do produto e do serviço"], ["pag-14.webp", "ECA · Medidas de proteção x medidas socioeducativas"], ["pag-15.webp", "Direito Ambiental · Responsabilidade ambiental: civil x adm. x penal"], ["pag-16.webp", "Previdenciário e Eleitoral · Segurados obrigatórios x facultativo"], ["pag-17.webp", "Filosofia do Direito · Jusnaturalismo x Positivismo jurídico"]], "testes": [{"materia": "Ética e Estatuto da OAB", "tema": "Incompatibilidade x Impedimento", "q": "Bruno, advogado, tomou posse como vereador e não integra a Mesa da Câmara. Um cliente quer contratá-lo para uma ação de cobrança contra uma empresa privada do ramo de alimentos, sem qualquer ligação com o poder público. Nessa situação, Bruno:", "alts": ["não pode aceitar, pois o mandato eletivo gera incompatibilidade com a advocacia.", "pode aceitar, pois é apenas impedido de advogar contra ou a favor do poder público e entidades ligadas.", "pode aceitar, desde que peça licença da inscrição durante o mandato.", "só pode advogar em causa própria enquanto durar o mandato."], "gab": "B", "porque": "Vereador fora da Mesa é impedido, não incompatível (art. 30, II). Causa entre particulares fica fora da proibição."}, {"materia": "Direito Penal", "tema": "Furto x Roubo x Extorsão", "q": "Armado, Caio obriga Lia a transferir R$ 2.000 por Pix para a conta dele, o que ela faz no próprio celular, com a senha que só ela conhece. A conduta de Caio configura:", "alts": ["furto qualificado.", "roubo majorado.", "extorsão.", "constrangimento ilegal."], "gab": "C", "porque": "A vantagem econômica dependeu de um ato da própria vítima (a transferência): extorsão, art. 158 do CP."}, {"materia": "Direito Constitucional", "tema": "Controle difuso x Controle concentrado", "q": "Em ação de cobrança, a 2ª Câmara Cível de um Tribunal de Justiça deixou de aplicar lei estadual por considerá-la contrária à Constituição Federal, sem submeter a questão ao plenário ou ao órgão especial e sem decisão anterior destes ou do STF sobre o tema. Bruna, advogada da parte vencida, deve sustentar que a decisão:", "alts": ["é válida, pois a Câmara apenas afastou a lei, sem declará-la inconstitucional.", "violou a reserva de plenário, exigida mesmo quando a lei é apenas afastada.", "é válida, pois no controle difuso qualquer órgão do tribunal decide sozinho.", "é nula, pois somente o STF pode deixar de aplicar lei por inconstitucionalidade."], "gab": "B", "porque": "Art. 97 da CF e Súmula Vinculante 10: órgão fracionário não afasta a incidência da lei sem levar a questão ao plenário ou ao órgão especial."}], "blocos": [{"n": 1, "materia": "Ética e Estatuto da OAB", "q": 8, "z": 1, "temas": ["Incompatibilidade x Impedimento", "Inviolabilidade do escritório x busca e apreensão", "Honorários: contratuais x sucumbência x arbitrados", "Censura x Suspensão x Exclusão", "Prisão do advogado: flagrante e Estado-Maior", "Sociedade de advogados x Sociedade unipessoal", "Publicidade na advocacia: pode x não pode", "Processo disciplinar: competência e recursos", "Inscrição principal x suplementar x transferência", "Renúncia x Revogação do mandato", "Sigilo profissional: regra x justa causa", "Licença x Cancelamento da inscrição", "Cobrança de honorários: prescrição e limites", "Acesso a autos: com procuração x sem procuração", "Advogado empregado x Advogado associado", "Substabelecimento com reserva x sem reserva", "Estagiário: sozinho x com o advogado", "Atividades privativas: regra x exceções", "Órgãos da OAB: quem tem personalidade jurídica", "Eleições e mandatos na OAB", "Conflito de interesses entre clientes", "Desagravo público", "Prescrição disciplinar x Reabilitação", "Advocacia pro bono x Advocacia dativa"]}, {"n": 2, "materia": "Direito Constitucional", "q": 6, "z": 2, "temas": ["Controle difuso x Controle concentrado", "ADI x ADC x ADPF: o que cada uma alcança", "Legitimados do art. 103: universais x especiais", "Habeas corpus x Habeas data x Mandado de segurança", "MS coletivo x Mandado de injunção x Ação popular", "Casa, sigilo telefônico, reunião e associação", "Competência privativa x comum x concorrente", "Emenda constitucional: quórum e limites", "Medida provisória: prazo, vedações e conversão", "Lei complementar x Lei ordinária, sanção e veto", "Brasileiro nato x naturalizado", "Direitos políticos: perda x suspensão", "Imunidade parlamentar: material x formal", "CPI: criação, poderes e limites", "Presidente: crime comum x de responsabilidade", "Intervenção federal: espontânea x provocada", "Estado de defesa x Estado de sítio", "Súmula vinculante e reclamação ao STF"]}, {"n": 3, "materia": "Direito Civil", "q": 6, "z": 2, "temas": ["Prescrição x Decadência", "Responsabilidade civil subjetiva x objetiva", "Sucessão legítima: ordem e concorrência do cônjuge", "Comunhão parcial x universal x separação de bens", "Usucapião: modalidades e prazos", "Erro x Dolo x Coação", "Nulidade x Anulabilidade", "Vício redibitório x Evicção", "Mora x Inadimplemento absoluto", "Incapacidade absoluta x relativa e emancipação", "Solidariedade ativa x passiva", "Posse x Detenção", "Impedimentos x Causas suspensivas do casamento", "Alimentos: quem deve, quanto e até quando", "Estado de perigo x Lesão", "Cláusula penal x Arras", "Doação: limites e revogação", "Indignidade x Deserdação"]}, {"n": 4, "materia": "Direito Processual Civil", "q": 6, "z": 2, "temas": ["Agravo de instrumento e o rol do art. 1.015", "Apelação: prazo, efeitos e admissibilidade", "Tutela de urgência x Tutela da evidência", "Tutela antecipada antecedente e estabilização", "Impugnação x Embargos à execução", "Competência absoluta x relativa", "Assistência x Denunciação x Chamamento", "Contestação x Reconvenção x Revelia", "Embargos de declaração x Agravo interno", "Incidente de desconsideração (IDPJ)", "Indeferimento da inicial x Improcedência liminar", "Recurso especial x Recurso extraordinário", "Gratuidade de justiça x Honorários de sucumbência", "Penhora e impenhorabilidade", "Coisa julgada x Ação rescisória", "IRDR x IAC x Reclamação", "Reintegração x Manutenção x Interdito proibitório", "Prazos processuais: contagem"]}, {"n": 5, "materia": "Direito Penal", "q": 6, "z": 2, "temas": ["Desistência x Arrep. eficaz x Arrep. posterior", "Erro de tipo x Erro de proibição", "Concurso material x formal x crime continuado", "Legítima defesa x Estado de necessidade", "Lei penal no tempo", "Concurso de pessoas: autor x partícipe", "Furto x Roubo x Extorsão", "Dolo eventual x Culpa consciente", "Prescrição: punitiva x executória", "Homicídio qualificado x Feminicídio", "Peculato x Concussão x Corrupção passiva", "Tentativa x Crime impossível", "Regime inicial: fechado x semiaberto x aberto", "Sursis x Livramento condicional", "Imputabilidade: doença mental, idade e embriaguez", "Estelionato: fraude e ação penal", "Calúnia x Difamação x Injúria", "Lei de Drogas: uso x tráfico"]}, {"n": 6, "materia": "Direito Processual Penal", "q": 6, "z": 2, "temas": ["Ação penal: incondicionada x condicionada x privada", "Prisão preventiva x Prisão temporária", "Inquérito policial: prazos e arquivamento", "Competência: lugar, conexão e foro", "Flagrante: próprio x impróprio x presumido", "Provas ilícitas e cadeia de custódia", "Júri: pronúncia x impronúncia x absolvição sumária", "Apelação x Recurso em sentido estrito", "Acordo de não persecução penal (ANPP)", "Emendatio libelli x Mutatio libelli", "Transação penal x Suspensão condicional do processo", "Habeas corpus x Revisão criminal", "Audiência de custódia", "Fiança e medidas cautelares diversas da prisão", "Procedimento comum: ordinário x sumário", "Citação: pessoal x hora certa x edital", "Nulidade absoluta x Nulidade relativa", "Execução penal: progressão e falta grave"]}, {"n": 7, "materia": "Direito Administrativo", "q": 5, "z": 3, "temas": ["Improbidade: dolo, espécies e sanções", "Licitação: dispensa x inexigibilidade", "Responsabilidade civil do Estado", "Anulação x Revogação x Convalidação", "Concurso, estabilidade e acumulação de cargos", "Intervenção do Estado na propriedade", "Concessão x Permissão x PPP", "Autarquia x Empresa pública x Soc. economia mista", "Poderes: hierárquico x disciplinar x de polícia", "Licitação: modalidades e fases", "Contratos administrativos: cláusulas exorbitantes", "Lei 8.112: reintegração x recondução x reversão", "Bens públicos: uso comum x especial x dominical", "Processo administrativo federal: recurso x revisão", "Terceiro setor: OS x OSCIP x OSC"]}, {"n": 8, "materia": "Direito do Trabalho", "q": 5, "z": 3, "temas": ["Dispensa sem justa causa x Demissão x Acordo", "Justa causa x Rescisão indireta", "Estabilidades provisórias no emprego", "Horas extras x Compensação x Banco de horas", "Intervalo intrajornada x Interjornada", "Salário x Remuneração: o que integra", "Interrupção x Suspensão do contrato", "Empregado x Autônomo x Eventual x Avulso", "Férias: aquisição, concessão e fracionamento", "Alteração do contrato e transferência", "Equiparação salarial", "Aviso prévio", "Terceirização x Grupo econômico x Sucessão", "Insalubridade x Periculosidade", "Convenção x Acordo coletivo e negociado x lei"]}, {"n": 9, "materia": "Direito Processual do Trabalho", "q": 5, "z": 3, "temas": ["Recurso ordinário x Revista x Agravo de petição", "Audiência: ausência do reclamante x do reclamado", "Preparo: custas x depósito recursal", "Competência material da Justiça do Trabalho", "Rito ordinário x Sumaríssimo x Sumário", "Honorários de sucumbência x Justiça gratuita", "Execução: citação, embargos e agravo de petição", "Competência territorial", "Petição inicial e jus postulandi", "Provas: ônus da prova e testemunhas", "Agravo de instrumento x Embargos de declaração", "Prescrição bienal x Quinquenal x Intercorrente", "Inquérito para apuração de falta grave", "Homologação de acordo extrajudicial", "Ação rescisória x Mandado de segurança"]}, {"n": 10, "materia": "Direito Tributário e Financeiro", "q": 7, "z": 3, "temas": ["Anterioridade anual x nonagesimal", "Imunidade x Isenção x Não incidência", "Responsabilidade: sucessores x terceiros", "Suspensão x Extinção x Exclusão do crédito", "Decadência x Prescrição tributárias", "Imposto x Taxa x Contribuição de melhoria", "Legalidade tributária e suas exceções", "Competência tributária x Capacidade ativa", "IPTU x ITBI x ISS", "ICMS x IPVA x ITCMD", "Lançamento: ofício x declaração x homologação", "Obrigação principal x acessória", "Denúncia espontânea", "Execução fiscal: embargos x pré-executividade", "Reforma Tributária: IBS, CBS e Imposto Seletivo", "PPA x LDO x LOA", "Crédito suplementar x especial x extraordinário", "LRF: limites da despesa com pessoal", "Precatório x RPV", "Princípios orçamentários", "Tribunal de Contas: parecer x julgamento"]}, {"n": 11, "materia": "Direito Empresarial", "q": 4, "z": 4, "temas": ["Endosso x Aval x Aceite", "Falência x Recuperação judicial x Extrajudicial", "Sociedade limitada: quotas e responsabilidade", "Recuperação judicial: créditos e stay period", "Cheque x Nota promissória x Duplicata", "Empresário: conceito, capacidade e registro", "Estabelecimento e trespasse", "Falência: ordem de pagamento dos credores", "Sociedade limitada x Sociedade anônima", "Desconsideração: teoria maior x teoria menor", "Patente x Marca x Desenho industrial", "Franquia x Leasing x Alienação fiduciária"]}, {"n": 12, "materia": "Direitos Humanos e Internacional", "q": 4, "z": 4, "temas": ["Comissão x Corte Interamericana", "Tratado de direitos humanos: emenda x supralegal", "Federalização: deslocamento de competência (IDC)", "Sistema global (ONU): Declaração x Pactos de 1966", "Grupos vulneráveis: tratados específicos", "Características dos direitos humanos", "LINDB: qual lei se aplica (elementos de conexão)", "Homologação de decisão estrangeira x rogatória", "Tratados: da assinatura ao decreto presidencial", "Repatriação x Deportação x Expulsão", "Imunidade de jurisdição x imunidade de execução", "Refúgio x Asilo político"]}, {"n": 13, "materia": "Direito do Consumidor", "q": 2, "z": 4, "temas": ["Fato x Vício do produto e do serviço", "Vício do produto: prazo para sanar e opções", "Relação de consumo: consumidor x fornecedor", "Oferta e publicidade enganosa x abusiva", "Práticas abusivas x Cláusulas abusivas", "Superendividamento"]}, {"n": 14, "materia": "ECA", "q": 2, "z": 4, "temas": ["Medidas de proteção x medidas socioeducativas", "Adoção: requisitos e efeitos", "Guarda x Tutela x Adoção", "Internação: hipóteses e prazos", "Conselho Tutelar", "Autorização para viajar: Brasil x exterior"]}, {"n": 15, "materia": "Direito Ambiental", "q": 2, "z": 4, "temas": ["Responsabilidade ambiental: civil x adm. x penal", "SNUC: proteção integral x uso sustentável", "Código Florestal: APP x Reserva legal", "Licenciamento ambiental e EIA/RIMA", "Competências ambientais (LC 140/2011)", "Princípios: prevenção x precaução x poluidor-pagador"]}, {"n": 16, "materia": "Previdenciário e Eleitoral", "q": 4, "z": 4, "temas": ["Segurados obrigatórios x facultativo", "Benefícios por incapacidade x Auxílio-acidente", "Pensão por morte x Auxílio-reclusão", "Período de graça x Carência", "Aposentadoria programada x BPC/LOAS", "Salário-maternidade", "Condições de elegibilidade x Inelegibilidades", "Propaganda eleitoral: o que pode e o que não pode", "Ações eleitorais: AIJE x AIME x RCED", "Partidos políticos: coligação x federação", "Sistemas eleitorais: majoritário x proporcional", "Captação ilícita de sufrágio x Corrupção eleitoral"]}, {"n": 17, "materia": "Filosofia do Direito", "q": 2, "z": 4, "temas": ["Jusnaturalismo x Positivismo jurídico", "Kelsen: Teoria Pura e norma fundamental", "Aristóteles: justiça distributiva x corretiva", "Utilitarismo x Kant x Rawls", "Hart x Dworkin x Alexy", "Bobbio: antinomias e critérios de solução"]}]};
+const C = window.R40_CFG, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const COR = { 1: "#FF5A36", 2: "#2F6FED", 3: "#0E9F74", 4: "#7C5CFC" };
+
+// preço, garantia e exame vindos da configuração
+$$(".pr").forEach(e => e.textContent = C.preco); $$(".gd").forEach(e => e.textContent = C.garantiaDias); $$(".ex").forEach(e => e.textContent = C.exame);
+
+// checkout: leva os parâmetros de campanha (utm, fbclid) junto
+const qs = location.search.replace(/^\?/, "");
+const url = C.checkout + (qs ? (C.checkout.includes("?") ? "&" : "?") + qs : "");
+$$("a.ck").forEach(a => { if (a.getAttribute("href") === "#") a.href = url; a.addEventListener("click", () => { if (a.href === url && window.fbq) fbq("track", "InitiateCheckout", { value: +C.preco, currency: "BRL" }); }); });
+// os botões fora da caixa de oferta rolam até ela; o da caixa e o fixo (depois de ver a oferta) vão direto para o checkout
+let viuOferta = false;
+
+// pixel
+if (C.pixel) { !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s) }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js"); fbq("init", C.pixel); fbq("track", "PageView"); fbq("track", "ViewContent", { content_name: "Rota 40", value: +C.preco, currency: "BRL" }); }
+
+// prazo da prova
+(function () { const p = new Date(C.prova), h = new Date(), dias = Math.round((new Date(p.getFullYear(), p.getMonth(), p.getDate()) - new Date(h.getFullYear(), h.getMonth(), h.getDate())) / 864e5), el = $("#prazo");
+  if (dias > 1) { el.innerHTML = `Faltam <b>${dias} dias</b> para a 1ª fase do ${C.exame} (10/01/2027)`; $("#fimh").innerHTML = `Faltam ${dias} dias. Pare de estudar sem ordem.`; }
+  else if (dias === 1) el.innerHTML = `A 1ª fase do ${C.exame} é <b>amanhã</b>`;
+  else if (dias === 0) el.innerHTML = `Hoje é dia de prova. Boa prova!`;
+  else el.innerHTML = `Caderno ilustrado para a 1ª fase do Exame de Ordem`; })();
+
+// barras da distribuição
+(function () { const el = $("#barras"); let h = "";
+  D.dist.forEach((m, i) => { if (i === 10) h += `<div class="corte"><em>até aqui: 58 questões</em></div>`;
+    h += `<div class="l"><span>${m[0]}</span><i style="width:${m[1] / 8 * 100}%;background:${COR[m[2]]};transition-delay:${i * 45}ms"></i><b>${m[1]}</b></div>`; });
+  el.innerHTML = h; new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { el.classList.add("on"); o.disconnect(); } }, { threshold: .2 }).observe(el); })();
+
+// calculadora
+(function () { const ra = $("#ra"), rb = $("#rb");
+  function upd() { const a = +ra.value, b = +rb.value, t = Math.floor(58 * a / 100 + 22 * b / 100 + 1e-9);
+    $("#va").textContent = a + "%"; $("#vb").textContent = b + "%"; $("#tot").textContent = t; $("#fill").style.width = (t / 80 * 100) + "%"; $("#fill").style.background = t >= 40 ? "#0E9F74" : "#FF5A36";
+    $("#veredito").textContent = t >= 40 ? (b === 0 ? "40 ou mais só com as dez maiores." : `Passou da linha dos 40, com ${t - 40} de folga.`) : `Faltam ${40 - t}. Olhe onde cada ponto pesa mais.`; }
+  ra.oninput = rb.oninput = upd; upd(); })();
+
+// lei x rota (abas no celular)
+$$(".abas button").forEach(b => b.onclick = () => { $$(".abas button").forEach(x => x.classList.toggle("on", x === b)); [...$("#duo").children].forEach((c, i) => c.classList.toggle("on", i == b.dataset.t)); });
+
+// teste
+(function () { const el = $("#quiz"); let k = 0, ac = 0;
+  function show() { const t = D.testes[k]; el.innerHTML = `<div class="tema">${t.materia} · ${t.tema}</div><p class="q">${t.q}</p>` +
+      t.alts.map((a, i) => `<button class="alt" data-i="${i}"><i>${"ABCD"[i]}</i><span>${a}</span></button>`).join("") + `<div class="fb"></div><button class="prox"></button>`;
+    $$(".alt", el).forEach(b => b.onclick = () => { if (el.dataset.done) return; el.dataset.done = 1; const ok = "ABCD"[b.dataset.i] === t.gab; ac += ok;
+      $$(".alt", el).forEach(x => { if ("ABCD"[x.dataset.i] === t.gab) x.classList.add("ok"); else if (x === b) x.classList.add("no"); });
+      const fb = $(".fb", el); fb.classList.add("on"); fb.innerHTML = `<b>${ok ? "Acertou." : "Errou, e é bom errar aqui."}</b>Gabarito ${t.gab}. ${t.porque}`;
+      const p = $(".prox", el); p.classList.add("on"); p.textContent = k + 1 < D.testes.length ? "Próximo teste →" : `Você fez ${ac} de ${D.testes.length}. Ver a oferta →`;
+      p.onclick = () => { if (k + 1 < D.testes.length) { k++; delete el.dataset.done; show(); } else location.hash = "#oferta"; }; }); }
+  show(); })();
+
+// galeria
+(function () { const el = $("#trilho"); el.innerHTML = D.galeria.map(g => `<figure><img src="img/${g[0]}" alt="${g[1]}" loading="lazy" width="760" height="1075"><figcaption>${g[1]}</figcaption></figure>`).join("");
+  const z = $("#zoom"); el.addEventListener("click", e => { const i = e.target.closest("figure")?.querySelector("img"); if (i) { $("img", z).src = i.src; z.classList.add("on"); z.scrollTop = 0; } }); z.onclick = () => z.classList.remove("on"); })();
+
+// mapa
+(function () { const el = $("#mapa"); let h = "", z0 = 0;
+  D.blocos.forEach(b => { if (b.z !== z0) { if (z0) h += "</div>"; z0 = b.z; h += `<div class="trecho"><h3><i style="background:${COR[b.z]}"></i>${D.znome[b.z]}</h3>`; }
+    h += `<details class="bl"><summary><span class="nn" style="background:${COR[b.z]}">${String(b.n).padStart(2, "0")}</span>${b.materia}<em>${b.q} questões · ${b.temas.length} páginas</em></summary><ol>${b.temas.map(t => `<li>${t}</li>`).join("")}</ol></details>`; });
+  el.innerHTML = h + "</div>"; })();
+
+// barra fixa: aparece depois da primeira dobra e some quando a oferta está na tela
+(function () { const f = $("#fixo"), of = $("#oferta"); let vis = false;
+  new IntersectionObserver(e => { vis = e[0].isIntersecting; if (vis) { viuOferta = true; $("a", f).href = url; } upd(); }, { threshold: .15 }).observe(of);
+  function upd() { f.classList.toggle("on", scrollY > 600 && !vis); } addEventListener("scroll", upd, { passive: true }); })();
+</script>
+</body>
+</html>
